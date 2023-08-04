@@ -26,4 +26,4 @@
   - Moved back for a later sprint
 
 # Comments:
-Longer sprint than usual, from now on, 40h planned for every sprint
+Longer sprint than usual. From now on, 40h planned for every sprint
