@@ -24,3 +24,6 @@
 - Displaying cards in a fan
   - Some problem with the space on the page forces the cards to be at a different height than expected by the code
   - Moved back for a later sprint
+
+# Comments:
+Longer sprint than usual, from now on, 40h planned for every sprint
