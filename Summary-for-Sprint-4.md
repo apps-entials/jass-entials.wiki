@@ -27,5 +27,7 @@
 ![Screenshot_20230831_162007_Jass-entials](https://github.com/apps-entials/jass-entials/assets/71313761/835e03aa-e744-4451-831f-6d54d72397e0)
 
 # Problems:
+- Implementing the better CPU logic took much longer than anticipated
 
 # Comments:
+- Some testing has been skipped, anticipating future changes in the cpu tactics and due to time constraints
