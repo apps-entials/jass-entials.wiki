@@ -1,4 +1,4 @@
-# Features Added:
+# Features added:
 
 # Problems:
 
