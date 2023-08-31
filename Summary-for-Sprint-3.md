@@ -15,5 +15,9 @@
 
 ![Screenshot_20230831_155814_Jass-entials](https://github.com/apps-entials/jass-entials/assets/71313761/65c9354a-b57b-4168-8054-da273aed5401)
 
+## Round points and Game points displaying:
+- at the end of a round, the points per team in the current round and the total points won in the game are displayed
+- the round and game points do not yet take multiplication factors into accound
+  - such as bidding in Sidi Barrani or trump suits in Coiffeur
 # Comments:
 Schieber Betting logic most likely still needs some tweeking in the future.
