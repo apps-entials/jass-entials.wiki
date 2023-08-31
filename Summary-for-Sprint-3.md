@@ -15,8 +15,5 @@
 
 ![Screenshot_20230831_155814_Jass-entials](https://github.com/apps-entials/jass-entials/assets/71313761/65c9354a-b57b-4168-8054-da273aed5401)
 
-
-# Problems:
-
-
 # Comments:
+Schieber Betting logic most likely still needs some tweeking in the future.
